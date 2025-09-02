@@ -1,0 +1,3 @@
+
+tuist install
+tuist generate
